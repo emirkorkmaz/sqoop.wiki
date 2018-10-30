@@ -2,6 +2,6 @@ Welcome to the sqoop wiki!
 
 Here they are, the sub-pages;  
 
-1. Import data to HDFS from MySQL with Sqoop2  
-2. Import data to HDFS from MySQL with Sqoop 
+1. [Import data to HDFS from MySQL with Sqoop2](https://github.com/emirkorkmaz/sqoop/wiki/Import-data-to-HDFS-from-MySQL-with-Sqoop2) 
+2. [Import data to HDFS from MySQL with Sqoop](https://github.com/emirkorkmaz/sqoop/wiki/Import-data-to-HDFS-from-MySQL-with-Sqoop) 
 
