@@ -20,6 +20,7 @@ First define our table in HBase, using hbase shell
 ![Create table](https://github.com/emirkorkmaz/sqoop/blob/master/misc/images/hbase-7.png)  
 
 Then build the sqoop import command matching with simple design above and then execute it   
+Pay attention to add user_id column -it is actually our row key- to --columns part. Otherwise, sqoop will raise a value error and yarn will terminate the job after 3 retries.  
 `sqoop import --connect jdbc:mysql://localhost/movielens --username root --password root --table ratings --columns "user_id,movie_id,rating" --hbase-table ratings_by_user --column-family rating --hbase-row-key user_id -m 1`  
 
 ![1](https://github.com/emirkorkmaz/sqoop/blob/master/misc/images/hbase-3.png)  
